@@ -9,7 +9,7 @@ DATACRUMBS_SO=${PROJECT_DIR}/build/libdatacrumbs.so
 DATA_DIR=${PROJECT_DIR}/build/data
 mkdir -p $DATA_DIR
 NUM_FILES=1
-NUM_OPS=$((32))
+NUM_OPS=$((102))
 PROC=1
 DIRECTIO=0
 TEST_CASE=0 #write=0 read=1 both=2
